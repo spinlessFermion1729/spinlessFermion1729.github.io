@@ -88,7 +88,7 @@ the Mott insulator.
 <div class="sx-papers" markdown="1">
 
 - J. Issing _et al._, [Phys. Rev. B **114**, 115128 (2026)](https://doi.org/10.1103/yr4y-bw4n) · [arXiv:2603.12022](https://arxiv.org/abs/2603.12022)
-- J. Issing _et al._, [arXiv:2605.11669](https://arxiv.org/abs/2605.11669), altermagnons at the metal–insulator transition
+- J. Issing _et al._, [Phys. Rev. B **114**, L351101 (2026)](https://doi.org/10.1103/6lh2-q1jx) · [arXiv:2605.11669](https://arxiv.org/abs/2605.11669)
 
 </div>
 </div>
